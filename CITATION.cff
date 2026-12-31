@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this project and the FluidX3D solver as described in CITATION.md."
+type: software
+title: "New Year Drag: 2026 vs 2027"
+authors:
+  - family-names: Bukharin
+    given-names: Nikolay
+version: "1.0.0"
+date-released: "2026-12-30"
+url: "https://github.com/RufusDreifus/new-year-drag"
+keywords:
+  - computational fluid dynamics
+  - lattice Boltzmann method
+  - FluidX3D
+  - wind tunnel

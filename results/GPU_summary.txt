@@ -1,0 +1,18 @@
+2026 versus 2027 at 100 km/h
+
+GPU 0   Quadro RTX 4000   driver 580.196.07
+FluidX3D 3.9   D3Q19   SRT   FP16S   subgrid model
+384 × 384 × 224    33,030,144 cells    12.5 mm grid
+Average from 480 force samples after 18,000 steps through step 54,000.
+Samples at 0.488025–1.458000 s with 0.002025 s spacing.
+
+2026   361.246 N   CD 1.27049   0.550 m²   409.3 s wall time
+  Forces from left to right in N    80.153   98.167   84.334   98.591
+2027   300.550 N   CD 1.22392   0.475 m²   412.7 s wall time
+  Forces from left to right in N    79.400   96.522   80.732   43.897
+
+2027 has 16.8% less drag compared with 2026.
+2027 minus 2026    -60.696 N
+Change in the unchanged first three digits    -6.002 N
+Reduction in each consecutive quarter    16.469%   16.906%   16.798%   17.034%
+These blocks describe one correlated time history per sign. The calculation does not establish mesh independence.

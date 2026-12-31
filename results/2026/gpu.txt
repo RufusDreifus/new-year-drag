@@ -1,0 +1,6 @@
+GPU
+0
+Quadro RTX 4000
+NVIDIA Corporation
+580.196.07
+7782

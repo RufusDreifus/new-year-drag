@@ -1,0 +1,8 @@
+# Local builds and simulations
+.venv/
+__pycache__/
+*.py[cod]
+obj/
+bin/
+wake.so
+runs/
