@@ -1,10 +1,12 @@
 # Solver citation
 
-The solver used for these calculations is FluidX3D 3.9 by Moritz Lehmann. The upstream repository does not specify a software DOI or a single preferred software citation. A clear repository citation is:
+FluidX3D’s upstream repository provides a `CITATION.cff`. Its software citation is:
 
-> Lehmann, Moritz. *FluidX3D*, version 3.9. ProjectPhysX. https://github.com/ProjectPhysX/FluidX3D
+> Lehmann, Moritz. *FluidX3D*. 2022. https://github.com/ProjectPhysX/FluidX3D
 
-The upstream FluidX3D README lists these references. The streaming-scheme and number-format papers are particularly relevant to the solver configuration used here.
+This project used FluidX3D version 3.9. The upstream solver citation does not specify a DOI, so cite the repository and record the version used.
+
+The FluidX3D README lists the references below. The streaming-scheme and number-format papers are especially relevant to this setup, which uses D3Q19 SRT and FP16S storage.
 
 1. Lehmann, M. “Esoteric Pull and Esoteric Push: Two Simple In-Place Streaming Schemes for the Lattice Boltzmann Method on GPUs.” *Computation* 10, no. 6 (2022): 92. https://doi.org/10.3390/computation10060092
 2. Lehmann, M., M. J. Krause, G. Amati, M. Sega, J. Harting, and S. Gekle. “Accuracy and performance of the lattice Boltzmann method with 64-bit, 32-bit, and customized 16-bit number formats.” *Physical Review E* 106, no. 1 (2022): 015308. https://doi.org/10.1103/PhysRevE.106.015308
@@ -14,4 +16,4 @@ The upstream FluidX3D README lists these references. The streaming-scheme and nu
 6. Lehmann, M. *High Performance Free Surface LBM on GPUs.* Master’s thesis, 2019. https://doi.org/10.15495/EPub_UBT_00005400
 7. Lehmann, M., and S. Gekle. “Analytic Solution to the Piecewise Linear Interface Construction Problem and Its Application in Curvature Calculation for Volume-of-Fluid Simulation Codes.” *Computation* 10, no. 2 (2022): 21. https://doi.org/10.3390/computation10020021
 
-These entries follow the reference list in the [upstream FluidX3D README](https://github.com/ProjectPhysX/FluidX3D#references). Consult the upstream repository for any later changes.
+The bibliography follows the [upstream FluidX3D README](https://github.com/ProjectPhysX/FluidX3D#references). The official software metadata is in the [upstream CITATION.cff](https://github.com/ProjectPhysX/FluidX3D/blob/master/CITATION.cff).
